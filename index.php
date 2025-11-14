@@ -8,6 +8,7 @@ if(!isset($_SESSION["admin_logged_in"])) {
 }
 
 
+include "includes/config.php";
 
 // Get hal
 $page = isset($_GET['hal']) ? $_GET['hal'] : 'dashboard';
