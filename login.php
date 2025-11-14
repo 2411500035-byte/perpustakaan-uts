@@ -5,7 +5,7 @@ require_once "includes/config.php";
 if(isset($_SESSION["admin_logged_in"])) {
     header("Location: index.php");
     exit;
-
+}
 if($_SERVER["REQUEST_METHOD"] == "POST") {
 
 
@@ -108,5 +108,5 @@ if($_SERVER["REQUEST_METHOD"] == "POST") {
         </div>
         <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
         <script src="assets/js/scripts.js"></script>
-    </body>
-</html>
+     </body>
+  </html>
