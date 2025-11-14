@@ -15,8 +15,8 @@
                 </a>
                 <div class="collapse" id="collapseLayouts" aria-labelledby="headingOne" data-bs-parent="#sidenavAccordion">
                     <nav class="sb-sidenav-menu-nested nav">
-                        <a class="nav-link" href="layout-static.html">Daftar Buku</a>
-                        <a class="nav-link" href="layout-sidenav-light.html">Tambah Buku</a>
+                        <a class="nav-link" href="index.php?hal=daftar-buku">Daftar Buku</a>
+                        <a class="nav-link" href="index.php?hal=tambah-buku">Tambah Buku</a>
                     </nav>
                 </div>
                 <a class="nav-link collapsed" href="#" data-bs-toggle="collapse" data-bs-target="#collapsePages" aria-expanded="false" aria-controls="collapsePages">
@@ -26,8 +26,9 @@
                 </a>
                 <div class="collapse" id="collapsePages" aria-labelledby="headingOne" data-bs-parent="#sidenavAccordion">
                     <nav class="sb-sidenav-menu-nested nav">
-                        <a class="nav-link" href="layout-static.html">Daftar Kategori</a>
-                        <a class="nav-link" href="layout-sidenav-light.html">Tambah Kategori</a>
+                        <a class="nav-link" href="index.php?hal=daftar-kategori">Daftar Kategori</a>
+                        <a class="nav-link" href="index.php?hal=tambah-kategori">Tambah Kategori</a>
+                        <a class="nav-link" href="index.php?hal=ubah-kategori">Ubah Kategori</a>
                     </nav>
                 </div>
 
@@ -38,9 +39,8 @@
                 </a>
                 <div class="collapse" id="colapsAnggota" aria-labelledby="headingOne" data-bs-parent="#sidenavAccordion">
                     <nav class="sb-sidenav-menu-nested nav">
-                        <a class="nav-link" href="layout-static.html">Daftar Anggota</a>
-                        <a class="nav-link" href="layout-sidenav-light.html">Tambah Anggota</a>
-                        <a class="nav-link" href="layout-sidenav-light.html">Peminjaman</a>
+                        <a class="nav-link" href="index.php?hal=daftar-anggota">Daftar Anggota</a>
+                        <a class="nav-link" href="index.php?hal=tambah-anggota">Tambah Anggota</a>
                     </nav>
                 </div>
 
@@ -66,7 +66,7 @@
                         <a class="nav-link" href="layout-static.html">Konfirmasi</a>
                     </nav>
                 </div>
-                <a class="nav-link" href="charts.html">
+                <a class="nav-link" href="logout.php">
                     <div class="sb-nav-link-icon"><i class="fas fa-sign-out"></i></div>
                     Logout
                 </a>
@@ -74,7 +74,7 @@
         </div>
         <div class="sb-sidenav-footer">
             <div class="small">Logged in as:</div>
-            Start Bootstrap
+            <?php echo $_SESSION['admin_nama_lengkap'] ?>
         </div>
     </nav>
 </div>
